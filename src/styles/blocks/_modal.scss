@@ -1,0 +1,85 @@
+@use '../helpers' as *;
+
+.modal{
+    
+    &__overlay{
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 3rem;
+        padding: 1rem;
+        background-color: rgba(0, 0, 0, 0.5);
+        transition-duration: var(--transition-duration);
+    }
+
+    &__content{
+        border-radius: 16px;
+        width: 500px;
+        height: 289px;
+
+        background: var(--color-white);
+    }
+
+    &__body{
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(128);
+
+        padding: rem(18) rem(30);
+
+        height: 100%;
+    }
+
+    &__head{
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(25);
+    }
+    &__h2{
+        font-weight: 500;
+        font-size: rem(24);
+        line-height: 100%;
+        text-transform: uppercase;
+
+        text-align: center;
+    }
+    &__input{
+        border: 1px solid var(--color-purple);
+        border-radius: 5px;
+        padding: 8px 16px;
+    }
+
+    &__buttons{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        &-cancel{
+            border: 1px solid var(--color-purple);
+            border-radius: 5px;
+            padding: 10px 22px;
+
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 100%;
+            text-transform: uppercase;
+            color: var(--color-purple);
+        }
+        &-apply{
+            background: var(--color-purple);
+            border: none;
+            border-radius: 5px;
+            padding: 10px 22px;
+
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 100%;
+            text-transform: uppercase;
+            color: var(--color-white);
+        }
+    }
+
+}

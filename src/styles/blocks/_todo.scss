@@ -1,0 +1,22 @@
+@use '../helpers' as *;
+
+.todo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__header{
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(18);
+    }
+
+    &__body{
+        display: flex;
+        flex-direction: row;
+        column-gap: rem(57);
+        justify-content: end;
+        align-items: end;
+    }
+}

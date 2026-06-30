@@ -1,0 +1,18 @@
+@use 'helpers' as *;
+
+:root{
+    --color-purple:#6C63FF;
+    --color-white:#F7F7F7;
+    --color-black:#252525;
+
+    --font-family:'Kanit', sans-serif;
+
+    --transition-duration: 0.2s;
+
+    --container-width: #{rem(750)};
+    --container-padding-x: #{rem(40)};
+
+    @include mobile{
+        --container-padding-x: #{rem(16)};
+    }
+}

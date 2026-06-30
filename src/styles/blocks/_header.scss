@@ -1,0 +1,46 @@
+@use '../helpers' as *;
+
+.header{
+    &__text{
+        text-align: center;
+    }
+
+    &__body{
+        display: flex;
+        flex-direction: row;
+        column-gap: rem(16);
+    }
+
+    &__input{
+        border: 1px solid var(--color-purple);
+        border-radius: rem(5);
+        padding: rem(8) rem(16);
+
+        background-image: url('../../icons/Search.svg');
+        background-repeat: no-repeat;
+        background-position: right 16px bottom 8.5px;
+
+        width: 595px;
+    }
+
+    &__list{
+        background: var(--color-purple);
+        color: var(--color-white);
+        border-radius: 5px;
+        border: 1px solid var(--color-purple);
+
+        height: rem(38);
+        width: rem(85);
+
+        &-item{
+            background: var(--color-white);
+            color: var(--color-purple);
+        }
+    }
+
+    &__button{
+        width: rem(38);
+        height: rem(38);
+    }
+
+}
